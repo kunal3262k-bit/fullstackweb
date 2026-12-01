@@ -12,15 +12,15 @@
     "@aws-amplify/ui-react": "^6.15.7",
     "aws-amplify": "^6.22.2",
     "next": "^15.5.0",
-    "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
   },
   "devDependencies": {
     "@aws-amplify/backend": "^1.25.1",
     "@aws-amplify/backend-cli": "^1.10.1",
     "@types/node": "^22.0.0",
-    "@types/react": "^19.0.0",
-    "@types/react-dom": "^19.0.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
     "aws-cdk-lib": "^2.180.0",
     "constructs": "^10.4.2",
     "typescript": "^5.7.3"
